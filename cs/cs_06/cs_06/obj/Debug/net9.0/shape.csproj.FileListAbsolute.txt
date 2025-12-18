@@ -1,0 +1,14 @@
+D:\HW06_653120100101\cs\cs_06\cs_06\bin\Debug\net9.0\shape.exe
+D:\HW06_653120100101\cs\cs_06\cs_06\bin\Debug\net9.0\shape.deps.json
+D:\HW06_653120100101\cs\cs_06\cs_06\bin\Debug\net9.0\shape.runtimeconfig.json
+D:\HW06_653120100101\cs\cs_06\cs_06\bin\Debug\net9.0\shape.dll
+D:\HW06_653120100101\cs\cs_06\cs_06\bin\Debug\net9.0\shape.pdb
+D:\HW06_653120100101\cs\cs_06\cs_06\obj\Debug\net9.0\shape.GeneratedMSBuildEditorConfig.editorconfig
+D:\HW06_653120100101\cs\cs_06\cs_06\obj\Debug\net9.0\shape.AssemblyInfoInputs.cache
+D:\HW06_653120100101\cs\cs_06\cs_06\obj\Debug\net9.0\shape.AssemblyInfo.cs
+D:\HW06_653120100101\cs\cs_06\cs_06\obj\Debug\net9.0\shape.csproj.CoreCompileInputs.cache
+D:\HW06_653120100101\cs\cs_06\cs_06\obj\Debug\net9.0\shape.dll
+D:\HW06_653120100101\cs\cs_06\cs_06\obj\Debug\net9.0\refint\shape.dll
+D:\HW06_653120100101\cs\cs_06\cs_06\obj\Debug\net9.0\shape.pdb
+D:\HW06_653120100101\cs\cs_06\cs_06\obj\Debug\net9.0\shape.genruntimeconfig.cache
+D:\HW06_653120100101\cs\cs_06\cs_06\obj\Debug\net9.0\ref\shape.dll

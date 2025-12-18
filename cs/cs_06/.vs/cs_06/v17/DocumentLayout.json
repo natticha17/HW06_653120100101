@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\HW06_653120100101\\cs\\cs_06\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E38B8B3F-B825-416F-8CBF-36BF20CDC764}|cs_06\\shape.csproj|d:\\hw06_653120100101\\cs\\cs_06\\cs_06\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E38B8B3F-B825-416F-8CBF-36BF20CDC764}|cs_06\\shape.csproj|solutionrelative:cs_06\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E38B8B3F-B825-416F-8CBF-36BF20CDC764}|cs_06\\shape.csproj|d:\\hw06_653120100101\\cs\\cs_06\\cs_06\\cylinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E38B8B3F-B825-416F-8CBF-36BF20CDC764}|cs_06\\shape.csproj|solutionrelative:cs_06\\cylinder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E38B8B3F-B825-416F-8CBF-36BF20CDC764}|cs_06\\shape.csproj|d:\\hw06_653120100101\\cs\\cs_06\\cs_06\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E38B8B3F-B825-416F-8CBF-36BF20CDC764}|cs_06\\shape.csproj|solutionrelative:cs_06\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E38B8B3F-B825-416F-8CBF-36BF20CDC764}|cs_06\\shape.csproj|d:\\hw06_653120100101\\cs\\cs_06\\cs_06\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E38B8B3F-B825-416F-8CBF-36BF20CDC764}|cs_06\\shape.csproj|solutionrelative:cs_06\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E38B8B3F-B825-416F-8CBF-36BF20CDC764}|cs_06\\shape.csproj|d:\\hw06_653120100101\\cs\\cs_06\\cs_06\\earth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E38B8B3F-B825-416F-8CBF-36BF20CDC764}|cs_06\\shape.csproj|solutionrelative:cs_06\\earth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Rectangle.cs",
+              "DocumentMoniker": "D:\\HW06_653120100101\\cs\\cs_06\\cs_06\\Rectangle.cs",
+              "RelativeDocumentMoniker": "cs_06\\Rectangle.cs",
+              "ToolTip": "D:\\HW06_653120100101\\cs\\cs_06\\cs_06\\Rectangle.cs",
+              "RelativeToolTip": "cs_06\\Rectangle.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAwCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T07:34:18.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Circle.cs",
+              "DocumentMoniker": "D:\\HW06_653120100101\\cs\\cs_06\\cs_06\\Circle.cs",
+              "RelativeDocumentMoniker": "cs_06\\Circle.cs",
+              "ToolTip": "D:\\HW06_653120100101\\cs\\cs_06\\cs_06\\Circle.cs",
+              "RelativeToolTip": "cs_06\\Circle.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA+wAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T07:34:05.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\HW06_653120100101\\cs\\cs_06\\cs_06\\Program.cs",
+              "RelativeDocumentMoniker": "cs_06\\Program.cs",
+              "ToolTip": "D:\\HW06_653120100101\\cs\\cs_06\\cs_06\\Program.cs",
+              "RelativeToolTip": "cs_06\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T21:58:00.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cylinder.cs",
+              "DocumentMoniker": "D:\\HW06_653120100101\\cs\\cs_06\\cs_06\\Cylinder.cs",
+              "RelativeDocumentMoniker": "cs_06\\Cylinder.cs",
+              "ToolTip": "D:\\HW06_653120100101\\cs\\cs_06\\cs_06\\Cylinder.cs",
+              "RelativeToolTip": "cs_06\\Cylinder.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T07:34:29.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Earth.cs",
+              "DocumentMoniker": "D:\\HW06_653120100101\\cs\\cs_06\\cs_06\\Earth.cs",
+              "RelativeDocumentMoniker": "cs_06\\Earth.cs",
+              "ToolTip": "D:\\HW06_653120100101\\cs\\cs_06\\cs_06\\Earth.cs",
+              "RelativeToolTip": "cs_06\\Earth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T07:33:32.779Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
